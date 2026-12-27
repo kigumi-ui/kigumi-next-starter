@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@awesome.me/webawesome':
-        specifier: 3.14.0
-        version: 3.14.0(@floating-ui/utils@0.2.11)(@types/node@20.19.39)(@types/react@19.2.14)
+        specifier: 3.16.0
+        version: 3.16.0(@floating-ui/utils@0.2.11)(@types/node@20.19.39)(@types/react@19.2.14)(sharp@0.34.5)
       clsx:
         specifier: ^2.1.1
         version: 2.1.1
@@ -39,8 +39,8 @@ importers:
 
 packages:
 
-  '@awesome.me/webawesome@3.14.0':
-    resolution: {integrity: sha512-m5rTGLK/iOvaVFOkYxRjiBOp8lwrBap5tv+zz1gsqLgAxlfwdvElB7BVGjs+Lf9gDps7bWRPTkG0FwZk40mk2A==}
+  '@awesome.me/webawesome@3.16.0':
+    resolution: {integrity: sha512-zk++8FKJDY8mQ3VZ+ksa+GMOchkOxEEcoo255qRPY4nw3xt8Gz4GBXgHupsmJa/Ok4kYFbbVI0I5EJ+sTELbww==}
     engines: {node: '>=14.17.0'}
 
   '@ctrl/tinycolor@4.1.0':
@@ -337,6 +337,15 @@ packages:
     resolution: {integrity: sha512-eYm0QWBtUrBWZWG0d386OGAw16Z995PiOVo2B7bjWSbHedGl5e0ZWaq65kOGgUSNesEIDkB9ISbTg/JK9dhCZA==}
     engines: {node: '>=6'}
 
+  colorthief@3.5.0:
+    resolution: {integrity: sha512-wV/6Rnkqdx07CAuv8O3WYKBU/j5QdSXbYUfGp26seMIqze5Q40C9ovBSZB9PeVV6XkGe3VWb4zUEtQCYzCfyEA==}
+    hasBin: true
+    peerDependencies:
+      sharp: '>=0.33.0'
+    peerDependenciesMeta:
+      sharp:
+        optional: true
+
   composed-offset-position@0.0.6:
     resolution: {integrity: sha512-Q7dLompI6lUwd7LWyIcP66r4WcS9u7AL2h8HaeipiRfCRPLMWqRx8fYsjb4OHi6UQFifO7XtNC2IlEJ1ozIFxw==}
     peerDependencies:
@@ -385,6 +394,10 @@ packages:
     resolution: {integrity: sha512-HR0m3bvu0jAPYiIvLUUQtdg1g6D247//lvcekpHO1WMvbwDlwSkZAX9Lw4F4YHE1T0HaaNve0tuAWuV1UJ6vtw==}
     engines: {node: '>= 18'}
     hasBin: true
+
+  microlighter@2.2.0:
+    resolution: {integrity: sha512-XFUHmKclX4taKWVpYkqJ/GlfUS27FzQTCph1u3v9OwkmQJGXry3Pk1e7SivLz6xGOCxRVyi3DSrztF3e460jrg==}
+    engines: {node: '>=18'}
 
   nanoid@3.3.11:
     resolution: {integrity: sha512-N8SpfPUnUp1bK+PMYW8qSWdl9U+wwNWI4QKxOYDy9JAro3WMX7p2OeVRF9v+347pnakNevPmiHhNmZ2HbFA76w==}
@@ -495,7 +508,7 @@ packages:
 
 snapshots:
 
-  '@awesome.me/webawesome@3.14.0(@floating-ui/utils@0.2.11)(@types/node@20.19.39)(@types/react@19.2.14)':
+  '@awesome.me/webawesome@3.16.0(@floating-ui/utils@0.2.11)(@types/node@20.19.39)(@types/react@19.2.14)(sharp@0.34.5)':
     dependencies:
       '@ctrl/tinycolor': 4.1.0
       '@floating-ui/dom': 1.7.6
@@ -506,14 +519,17 @@ snapshots:
       '@lit/react': 1.0.8(@types/react@19.2.14)
       '@shoelace-style/animations': 1.2.0
       '@shoelace-style/localize': 3.2.3
+      colorthief: 3.5.0(sharp@0.34.5)
       composed-offset-position: 0.0.6(@floating-ui/utils@0.2.11)
       lit: 3.3.2
       marked: 11.2.0
+      microlighter: 2.2.0
       nanoid: 5.1.9
     transitivePeerDependencies:
       - '@floating-ui/utils'
       - '@types/node'
       - '@types/react'
+      - sharp
 
   '@ctrl/tinycolor@4.1.0': {}
 
@@ -727,6 +743,10 @@ snapshots:
 
   clsx@2.1.1: {}
 
+  colorthief@3.5.0(sharp@0.34.5):
+    optionalDependencies:
+      sharp: 0.34.5
+
   composed-offset-position@0.0.6(@floating-ui/utils@0.2.11):
     dependencies:
       '@floating-ui/utils': 0.2.11
@@ -773,6 +793,8 @@ snapshots:
       lit-html: 3.3.2
 
   marked@11.2.0: {}
+
+  microlighter@2.2.0: {}
 
   nanoid@3.3.11: {}
 
